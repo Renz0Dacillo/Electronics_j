@@ -1,5 +1,5 @@
 # **Product Backlog**
-*Circuitos eléctricos, Nilsson
+* Circuitos eléctricos, Nilsson
   * Ley de Kirchoff (pág 42)
   * Wheatstone (pág 84)
   * Resistencias triángulo-estrella
