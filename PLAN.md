@@ -47,10 +47,10 @@
 * Front-end analógico para ECG o EMG básico (instrumentación biomédica)
 * Generador de funciones analógico (Seno/Cuadrada/Triangular)
 ## Nivel 3: STM32, High Speed Digital Design, Electrónica de potencia, KiCad
-* Hacer un circuito que elimine ruido de los cables ethernet
 * Convertidor DC-AC
 * Driver de motor BLDC o puente H discreto con protección
 * Control de posición de un motor DC
+
 # Sprints
 ### Sprint 1 
 * Ley de Kirchoff (pág 42)
@@ -60,8 +60,6 @@
 * Método de corrientes de malla
 * Equivalentes de Thévenin y Norton - complementar con AoE
 * Transferencia de máxima potencia
-* Capítulo 5 (OpApms Básicos) - Complementar con AoE
-* Capítulo 6 (bobinas y condensadores)
 * Bobinas
 * Condensadores
 ### Sprint 2
@@ -69,29 +67,30 @@
 * Circuito RC
 * Circuito RLC
 * Capítulo 9 (análisis de circuitos con fuente AC)
+* OpAmps (Básico)
+### Sprint 3 
 * Capítulo 12 (transformada de Laplace)
 * Capítulo 13 (transformada de Laplace en análisis de circuitos)
-### Sprint 3 
 * Capítulo 14 (Filtros)-Complementar con Sedra
 * Capítulo 15 (Filtros activos) - Complementar con Sedra
+### Sprint 4 
 * Amplificadores
 * Diodos
-* _Amplificador de audio discreto (Clase AB sencillo) (Proyecto)_
-### Sprint 4  
 * Transistores BJT
 * Transistores MOSFET
 * Pequeña señal
 * _Regulador de voltaje lineal discreto (con referencia Zener + transistor de paso)_
 ### Sprint 5  
-* _Filtro activo analógico multi-etapa (ej. Sallen-Key o Butterwoth de 4.º orden)_
 * opApms -Complementar con AoE y Nilsson
-* CMOS -Complementar con AoE
-* filtros -Complementar con Nilsson
-* memorias -Complementar con AoE
+* _Amplificador de audio discreto (Clase AB sencillo)_
 ### Sprint 6
+* CMOS -Complementar con AoE
+* memorias -Complementar con AoE
 * Osciladores y timers
 * Convertidores digital-analógico
 * Computadoras
+* _Filtro activo analógico multi-etapa (ej. Sallen-Key o Butterwoth de 4.º orden)_
+## KiCad
 ### Sprint 7
 * Front-end analógico para ECG o EMG básico (instrumentación biomédica)
 * Teoría de sistemas embebidos
@@ -114,5 +113,3 @@
 * High Speed Digital design
 ### Sprint 13
 * Driver de motor BLDC o puente H discreto con protección
-### Sprint 14
-* Hacer un circuito que elimine ruido de los cables ethernet
