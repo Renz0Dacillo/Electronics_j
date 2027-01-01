@@ -37,6 +37,7 @@
 * Making Embedded systems, Guide to ARM Cortex, Mastering STM32
 * High Speed Digital design
 * Power Electronics
+* Inductancia mutua
 ### Proyectos _Meta: 10 proyectos_
 ## Nivel 1:
 * Amplificador de audio discreto (Clase AB sencillo)
@@ -63,11 +64,11 @@
 * Bobinas
 * Condensadores
 ### Sprint 2
+* OpAmps (Básico)
 * Circuito RL
 * Circuito RC
 * Circuito RLC
 * Capítulo 9 (análisis de circuitos con fuente AC)
-* OpAmps (Básico)
 ### Sprint 3 
 * Capítulo 12 (transformada de Laplace)
 * Capítulo 13 (transformada de Laplace en análisis de circuitos)
@@ -107,6 +108,7 @@
 * High Speed Digital design
 * Electrónica de potencia, Thiristores
 * Electrónica de potencia, Driver de thiristores
+* Inductancia mutua
 ### Sprint 12
 * Convertidor DC-AC
 * Electrónica de potencia
